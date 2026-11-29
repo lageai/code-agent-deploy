@@ -29,13 +29,15 @@ The skill never reads, prints or asks for that key. If `appcli` is missing, the 
 **skills.sh**
 
 ```bash
-npx skills add lageyun/code-agent-deploy
+npx skills add lageai/code-agent-deploy
 ```
+
+Install count and ranking live at https://skills.sh/lageai/code-agent-deploy
 
 **Claude Code** — copy the skill folder into your skills directory:
 
 ```bash
-git clone https://github.com/lageyun/code-agent-deploy.git
+git clone https://github.com/lageai/code-agent-deploy.git
 cp -R code-agent-deploy/skills/code-agent-deploy ~/.claude/skills/
 ```
 
