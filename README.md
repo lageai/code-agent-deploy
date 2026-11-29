@@ -32,8 +32,6 @@ The skill never reads, prints or asks for that key. If `appcli` is missing, the 
 npx skills add lageai/code-agent-deploy
 ```
 
-Install count and ranking live at https://skills.sh/lageai/code-agent-deploy
-
 **Claude Code** — copy the skill folder into your skills directory:
 
 ```bash
